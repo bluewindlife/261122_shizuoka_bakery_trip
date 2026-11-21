@@ -1,10 +1,10 @@
 # 2026年11月22日 静岡・焼津・藤枝・島田 パン巡り
 
 - **Project ID:** `261121-2105`
-- **Version:** `0.1`
-- **Last updated:** 2026-11-21 21:05 JST
+- **Version:** `0.2`
+- **Last updated:** 2026-11-22 JST
 - **Date:** 2026-11-22 (Sun), JST (UTC+09:00)
-- **Route:** 袋井・愛野 08:15 → petit a petit 09:30 → NaCha 10:30 → 月とマーニ 12:00 → BUN CLUB 13:20 → 袋井・愛野 15:20（目安）
+- **Route:** 袋井・愛野 08:15 → petit a petit 09:30 → NaCha 10:30 → 月とマーニ 12:00 → BUN CLUB 13:20 → HARVESTA 新嘗祭（浜岡砂丘なごみ）14:55 → 袋井・愛野 16:35（目安）
 
 ## 目的
 
@@ -28,6 +28,13 @@
 - **公開URL:** https://bluewindlife.github.io/261122_shizuoka_bakery_trip/
 - 公開URLのブラウザ実表示とHTTP 200応答は未検証。
 
+## 追加イベント（v0.2）
+
+- HARVESTA 新嘗祭：2026年11月22日（日）12:00開始、会場は浜岡砂丘なごみ（御前崎市池新田9122-1）。
+- 目的は ohesocafe__aico の米粉マフィンとスコーン。投稿画像に出店告知あり。
+- BUN CLUB後の移動約60分、会場到着14:55、滞在25分、袋井帰着16:35を暫定計画に設定。
+- 終了時刻・午後の売り切れ情報と実走行時間は未確認。到着前にInstagramで確認すること。
+
 ## 確認事項
 
 - 営業時間は通常営業情報。2026-11-22固有の臨時休業は未確認。
@@ -41,3 +48,5 @@
 - NaCha: https://www.instagram.com/cafe.nacha/ , https://www.at-s.com/life/article/ats/1984314.html
 - 月とマーニ: https://www.instagram.com/mani.b.2020/ , https://tabelog.com/shizuoka/A2203/A220301/22045448/
 - BUN CLUB: https://www.instagram.com/bunclub.jp/ , https://www.satv.co.jp/0300program/0010tobikkiri/0004syokudo/202611/tobishoku_theme_20261109/2026-1112-01.html
+- HARVESTA出店者： https://www.instagram.com/ohesocafe__aico/
+- 浜岡砂丘なごみ（公式所在地）： https://nagomi-hamaokasakyu.com/information/
