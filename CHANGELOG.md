@@ -18,7 +18,7 @@
 - Chromium（390px幅）で横スクロールなし、旅行前・旅行中・旅行終了後の日時判定を確認済み。
 - 準備チェックの画面操作を確認済み。ブラウザを再起動した際のlocalStorage永続性は未検証。
 - GitHub公開リポジトリを作成し、mainに index.html / README.md / CHANGELOG.md を登録済み。
-- GitHub Pages設定と本番URLの表示は未完了。
+- GitHub PagesのSourceはGitHub Actions。`.github/workflows/deploy.yml` を追加し、2026-11-21 23:26 JST に初回デプロイ成功（run #1）。公開URLの実表示確認は未完了。
 
 ### 未検証・留保
 - 2026-11-22の臨時営業・欠品情報、実走行時間、現地駐車場、公開Pagesでの実機表示。
