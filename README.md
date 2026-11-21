@@ -21,10 +21,12 @@
 
 ## GitHub Pages 公開
 
-1. GitHubで公開リポジトリ `261122_shizuoka_bakery_trip` を作成する。初期化時にREADMEを生成してもよい。
-2. `index.html`、`README.md`、`CHANGELOG.md` を既定ブランチ（`main`）のルートにアップロードする。
-3. Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch: **main**、Folder: **/(root)** → Save。
-4. `https://bluewindlife.github.io/261122_shizuoka_bakery_trip/` がHTTP 200で表示されることを確認する。
+- **公開設定:** Settings → Pages → Source: **GitHub Actions**。
+- **ワークフロー:** `.github/workflows/deploy.yml`。
+- `main` にpushすると静的ファイルをGitHub Pagesへ自動デプロイする。Actionsタブから手動実行も可能。
+- **GitHub Actions初回デプロイ:** 2026-11-21 23:26 JST に成功（run #1）。
+- **公開URL:** https://bluewindlife.github.io/261122_shizuoka_bakery_trip/
+- 公開URLのブラウザ実表示とHTTP 200応答は未検証。
 
 ## 確認事項
 
